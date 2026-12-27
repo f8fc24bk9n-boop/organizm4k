@@ -2,9 +2,18 @@
 <rss version="2.0">
 <channel>
 <title>Организм 4К</title>
-<link>https://vk.ru/organizm4k</link>
+<link>https://f8fc24bk9n-boop.github.io/organizm4k/</link>
 <description>Увидь себя изнутри</description>
 <language>ru</language>
+
+<item>
+<title>Почему желудок не переваривает сам себя?</title>
+<description>Стенки желудка защищены слоем слизи и бикарбонатами, которые препятствуют повреждению слизистой оболочки кислотой. Клетки поверхностного эпителия регулярно обновляются. Организм 4К — Увидь себя изнутри.</description>
+<link>https://f8fc24bk9n-boop.github.io/organizm4k/#post-002</link>
+<guid isPermaLink="false">organizm4k-002</guid>
+<pubDate>Sun, 27 Dec 2026 21:34:00 +0300</pubDate>
+</item>
+
 <item>
 <title>Почему роговица глаза прозрачная?</title>
 <description>Роговица глаза не содержит кровеносных сосудов. Кислород она получает преимущественно из воздуха через слёзную плёнку. Особое расположение коллагеновых волокон обеспечивает её прозрачность. Организм 4К — Увидь себя изнутри.</description>
@@ -12,5 +21,6 @@
 <guid isPermaLink="false">organizm4k-001</guid>
 <pubDate>Sun, 27 Dec 2026 20:35:00 +0300</pubDate>
 </item>
+
 </channel>
 </rss>
