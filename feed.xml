@@ -1,26 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
 <title>Организм 4К</title>
 <link>https://f8fc24bk9n-boop.github.io/organizm4k/</link>
 <description>Увидь себя изнутри</description>
 <language>ru</language>
-
 <item>
 <title>Почему желудок не переваривает сам себя?</title>
-<description>Стенки желудка защищены слоем слизи и бикарбонатами, которые препятствуют повреждению слизистой оболочки кислотой. Клетки поверхностного эпителия регулярно обновляются. Организм 4К — Увидь себя изнутри.</description>
-<link>https://f8fc24bk9n-boop.github.io/organizm4k/#post-002</link>
-<guid isPermaLink="false">organizm4k-002</guid>
-<pubDate>Sun, 27 Dec 2026 21:34:00 +0300</pubDate>
-</item>
+<description><![CDATA[
+Внутри желудка находится соляная кислота. Почему же она не разрушает его стенки?
 
-<item>
-<title>Почему роговица глаза прозрачная?</title>
-<description>Роговица глаза не содержит кровеносных сосудов. Кислород она получает преимущественно из воздуха через слёзную плёнку. Особое расположение коллагеновых волокон обеспечивает её прозрачность. Организм 4К — Увидь себя изнутри.</description>
-<link>https://f8fc24bk9n-boop.github.io/organizm4k/#post-001</link>
-<guid isPermaLink="false">organizm4k-001</guid>
-<pubDate>Sun, 27 Dec 2026 20:35:00 +0300</pubDate>
-</item>
+Защиту обеспечивают слизь, бикарбонаты и постоянное обновление клеток слизистой оболочки.
 
+Организм 4К — Увидь себя изнутри.
+]]></description>
+<link>https://f8fc24bk9n-boop.github.io/organizm4k/#post-003</link>
+<guid isPermaLink="false">organizm4k-003</guid>
+<pubDate>Sun, 27 Dec 2026 21:58:00 +0300</pubDate>
+<media:content url="https://f8fc24bk9n-boop.github.io/organizm4k/AFF9D59D-9206-45FC-AABF-FA66771E3831.png" type="image/png" medium="image"/>
+<enclosure url="https://f8fc24bk9n-boop.github.io/organizm4k/AFF9D59D-9206-45FC-AABF-FA66771E3831.png" length="0" type="image/png"/>
+</item>
 </channel>
 </rss>
